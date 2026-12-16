@@ -52,7 +52,7 @@ function M.setup(colors, config)
         StatusLineNC = { fg = colors.bg2, bg = colors.bg1, style = "NONE" },
         TabLine = { bg = colors.bg1, fg = colors.fg0, style = "NONE" },
         TabLineFill = { bg = colors.bg0, style = "NONE" },
-        TabLineSel = { fg = colors.bg0, bg = colors.gree0, style = "NONE" },
+        TabLineSel = { fg = colors.bg0, bg = colors.green0, style = "NONE" },
         Title = { fg = colors.green1, style = "bold" },
         Visual = { bg = colors.bg2 },
         VisualNOS = { link = "Visual" },
